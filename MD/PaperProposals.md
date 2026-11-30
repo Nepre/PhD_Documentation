@@ -3,10 +3,6 @@
 # Potential Academic Papers
 Paper A: Real-time approximations of layered material deformation
 Paper B: Sparse, persistent, multi-resolution data structure & optimization
-Paper A: Real-time approximations of layered material deformation 
-
-Paper B: Sparse, persistent, multi-resolution data structure & optimization 
-
 Paper C: Inferring terrain deformation parameters from high fidelity simulations
 
 ## Working Title
@@ -74,6 +70,8 @@ These could be such as:
 - Interaction with underlying layers
 
 ![Paper A visualization](Images/Paper1.jpg)
+
+<div style="page-break-after: always;"></div>
 
 ## Working Title
 ### Sparse, persistent, multi-resolution data structure & optimization
@@ -153,6 +151,8 @@ This way we will have quantitative metrics of how the system behaves with differ
 and we will be able to evaluate whether the expected behavior occurs.
 
 ![Paper B visualization](Images/Paper2.jpg)
+
+<div style="page-break-after: always;"></div>
 
 ## Working Title
 ### Inferring terrain deformation parameters from high fidelity simulations
